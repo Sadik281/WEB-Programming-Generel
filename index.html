@@ -1,0 +1,147 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, 
+initial-scale=1"> 
+  <title>Exam</title> 
+  <link rel="stylesheet" href="style.css"> 
+</head> 
+<body> 
+  
+<div class="header c1"> 
+  <div class="title">UIU Residence</div> 
+  <div class="tabs"> 
+    <div>Dashboard</div> 
+    <div>Room</div> 
+    <div>Payment</div> 
+    <div>Support</div> 
+  </div> 
+  <div class="user"> 
+    <div class="avatar">R</div> 
+    <div>Rahim</div> 
+  </div> 
+</div> 
+  
+<div class="main"> 
+  
+  <div class="stats"> 
+    <div class="stat c1"> 
+      <small>TOTAL ROOMS</small> 
+      <h2>120</h2> 
+    </div> 
+    <div class="stat c2"> 
+      <small>TOTAL ROOMS</small> 
+      <h2>120</h2> 
+    </div> 
+    <!-- same for c3, c4 --> 
+  </div> 
+   
+  <div class="row"> 
+  
+    <div class="box left"> 
+      <h3>Available Rooms</h3> 
+      <div class="grid"> 
+        <div class="card"> 
+          <b>ROOM A-204</b> 
+          <p>Double</p> 
+          <p>Monthly rent 6500/=</p> 
+          <button class="btn">Select Room</button> 
+        </div> 
+        <!-- copy card 3 more times --> 
+      </div> 
+    </div> 
+  
+    <div class="box right"> 
+      <h3>Room Application</h3> 
+      <input type="text" placeholder="Enter name"> 
+      <input type="number" placeholder="011XXXXXXXX"> 
+      <select> 
+        <option>CSE</option> 
+        <option>EEE</option> 
+      </select> 
+      <textarea rows="3"></textarea> 
+      <button class="btn">Submit</button> 
+    </div> 
+  
+  </div> 
+  
+  <table> 
+    <tr> 
+      <th>ID</th><th>Name</th><th>Status</th> 
+    </tr> 
+    <tr> 
+      <td>1</td><td>Rahim</td> 
+      <td><span class="badge">Paid</span></td> 
+    </tr> 
+  </table> 
+  
+</div> 
+
+<!-- navbar as list (instead of divs) --> 
+<ul class="nav"> 
+  <li><a href="#">Home</a></li> 
+  <li><a href="#">About</a></li> 
+</ul> 
+  
+<!-- sidebar + content layout --> 
+<div class="wrap"> 
+  <div class="side"> 
+    <a href="#">Menu 1</a> 
+    <a href="#">Menu 2</a> 
+  </div> 
+  <div class="content"> 
+    ... 
+  </div> 
+</div> 
+  
+<!-- hero / banner --> 
+<div class="hero"> 
+  <h1>Welcome</h1> 
+  <p>Subtitle text</p> 
+  <button class="btn">Start</button> 
+</div> 
+  
+<!-- image card + status badges --> 
+<div class="card"> 
+  <img src="a.jpg" alt="photo"> 
+  <h4>Title</h4> 
+  <span class="badge b-red">Due</span> 
+</div> 
+  
+<!-- notice / alert + progress --> 
+<div class="alert">Notice text</div> 
+<div class="bar"> 
+  <div class="fill"></div> 
+</div> 
+<a href="#">Link</a> 
+<img src="a.jpg" width="100"> 
+<ul><li>Item</li></ul> 
+<input type="email" placeholder="Email"> 
+<input type="date"> 
+<h1>..</h1> <strong>..</strong> <em>..</em> 
+<hr> 
+<footer>&copy; 2026 UIU</footer> 
+&nbsp;  &#2547; (taka)  &rarr; 
+<!-- form with labels --> 
+<form> 
+  <label>Name</label> 
+  <input type="text" required> 
+  <label><input type="radio" name="g"> Male</label> 
+  <label><input type="checkbox"> Agree</label> 
+  <button type="submit">Send</button> 
+</form> 
+  
+<!-- table with thead / colspan --> 
+<table> 
+  <thead> 
+    <tr><th colspan="2">Title</th></tr> 
+  </thead> 
+  <tbody> 
+    <tr><td>A</td><td>B</td></tr> 
+  </tbody> 
+</table>
+
+
+</body> 
+</html>

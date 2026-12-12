@@ -1,0 +1,312 @@
+/* ---------- colors ---------- */
+.c1 {
+  background: #17477e;
+}
+
+.c2 {
+  background: #bf702b;
+}
+
+.c3 {
+  background: #278849;
+}
+
+.c4 {
+  background: #76539e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* ---------- header ---------- */
+.header {
+  height: 10vh;
+  padding: 0 15px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tabs {
+  display: flex;
+  gap: 25px;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.avatar {
+  height: 35px;
+  width: 35px;
+  border-radius: 50%;
+  background: white;
+  color: #17477e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ---------- main + stats ---------- */
+.main {
+  min-height: 90vh;
+  background: #e8eef5;
+  padding: 10px;
+}
+
+.stats {
+  display: flex;
+  gap: 10px;
+}
+
+.stat {
+  width: 25%;
+  padding: 12px;
+  color: white;
+  border-radius: 8px;
+}
+
+.stat h2 {
+  margin: 4px 0 0;
+}
+
+/* ---------- row / boxes ---------- */
+.row {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.box {
+  background: white;
+  padding: 10px;
+  border: 3px solid black;
+}
+
+.left {
+  width: 60%;
+}
+
+.right {
+  width: 40%;
+}
+
+.grid {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 1fr 1fr;
+}
+
+.card {
+  padding: 10px;
+  background: #eff5fc;
+  border: 2px solid black;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.card p {
+  margin: 4px 0;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, .2);
+}
+
+/* ---------- button / form ---------- */
+.btn {
+  width: 100%;
+  padding: 6px;
+  border: none;
+  background: #17477e;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #278849;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 6px;
+  margin-bottom: 10px;
+  border: 1px solid #999;
+  border-radius: 8px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #17477e;
+}
+
+/* ---------- table ---------- */
+table {
+  width: 100%;
+  margin-top: 10px;
+  border-collapse: collapse;
+  background: white;
+}
+
+th,
+td {
+  padding: 8px;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+th {
+  background: #17477e;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background: #f2f2f2;
+}
+
+.badge {
+  background: #278849;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 10px;
+}
+
+/* ---------- extra: nav list ---------- */
+.nav {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+}
+
+.nav a,
+.side a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- extra: sidebar layout ---------- */
+.wrap {
+  display: flex;
+  min-height: 90vh;
+}
+
+.side {
+  width: 200px;
+  background: #17172d;
+  padding: 10px;
+}
+
+.side a {
+  display: block;
+  padding: 8px;
+}
+
+.side a:hover {
+  background: #344c61;
+}
+
+.content {
+  flex: 1;
+  padding: 10px;
+}
+
+/* ---------- extra: hero ---------- */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  color: white;
+  background: linear-gradient(#17477e, #278849);
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin: 0 0 10px;
+}
+
+.hero .btn {
+  width: auto;
+  padding: 8px 24px;
+}
+
+/* ---------- extra: alert / progress ---------- */
+.alert {
+  padding: 10px;
+  background: #fdebc0;
+  border-left: 5px solid #c97800;
+  border-radius: 4px;
+}
+
+.bar {
+  height: 10px;
+  background: #ddd;
+  border-radius: 5px;
+}
+
+.fill {
+  width: 70%;
+  height: 100%;
+  background: #278849;
+  border-radius: 5px;
+}
+
+/* ---------- extra: image card / footer ---------- */
+.card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.footer {
+  background: #17172d;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+.b-green {
+  background: #23ad60;
+}
+
+.b-red {
+  background: #e84c3d;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* ---------- responsive ---------- */
+@media (max-width:600px) {
+
+  .row,
+  .stats {
+    flex-direction: column;
+  }
+
+  .left,
+  .right,
+  .stat {
+    width: 100%;
+  }
+}
